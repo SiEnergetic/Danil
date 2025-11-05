@@ -1,0 +1,5 @@
+{
+  "name": "Business Process Visualizer: Rosseti",
+  "description": "An interactive web application that visualizes the business process of 'Formation of useful supply of electrical energy' for legal entities and individuals, based on the typical model for companies of the PJSC Rosseti group.",
+  "requestFramePermissions": []
+}
